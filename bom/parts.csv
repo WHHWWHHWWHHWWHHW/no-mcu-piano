@@ -1,0 +1,59 @@
+﻿LCSC,Manufacturer,MPN,Value,Footprint,Qty,Optional_spares,Designators,Notes,URL
+C207036,Littelfuse(美国力特),1206L075/13.2WR,自恢复 0.75 A,1206,1,1,F1,串在 VBUS 与 USB5 之间。,https://item.szlcsc.com/208155.html
+C283540,韩国韩荣,TYPE-C-31-M-17,USB-C 电源座 6P,6P 贴片带固定脚,1,1,J1,只接 5 V，外壳接 UG。,https://item.szlcsc.com/269351.html
+C3012204,HCTL(华灿天禄),PZ254-1-02-Z-8.5,1×2 直排公针,2.54 mm,3,1,"J2, J3, J5",J2-1 接笔，J3-1 接扬声器，J5-1 为线路输出。,https://item.szlcsc.com/3516675.html
+C2894926,HCTL(华灿天禄),PZ254-1-03-Z-8.5,1×3 直排公针,2.54 mm,1,1,J4,从左至右为 VP、GND、VN。,https://item.szlcsc.com/3132602.html
+C5357463,MORNSUN(金升阳),A0512S-2WR3,隔离 5 V 转 ±12 V,SIP 19.7×7.1,1,0,M1,核对 A0512S-2WR3，输入 4.5 至 5.5 V。,https://item.szlcsc.com/6164745.html
+C350565,TI(德州仪器),TL071IDR,单运放 TL071,SOIC-8,2,1,"U1, U2",单运放，注意 1 脚方向。,https://www.lcsc.com/product-detail/C350565.html
+C3014305,UMW(友台半导体),LM317DCYR,正稳压 LM317,SOT-223,1,0,U3,1 调节，2 输出，3 输入，散热片接输出。,https://item.szlcsc.com/3524158.html
+C54540196,HGSEMI(华冠),LM337MP/TR-HG,负稳压 LM337,SOT-223,1,0,U4,1 调节，2 输入，3 输出，散热片接输入。,https://item.szlcsc.com/57897322.html
+C553191,TI(德州仪器),CD4066BPWR,四路开关 4066,TSSOP-14,8,1,U5-U12,需 CD4066B，工作在 12 V 跨度。,https://www.lcsc.com/product-detail/C553191.html
+C2128,CJ(江苏长电/长晶),1N4148WS,开关管 1N4148WS,SOD-323,4,6,D1-D4,带色环的一端为阴极。,https://item.szlcsc.com/2485.html
+C118876,onsemi(安森美),SS14FL,肖特基 SS14FL,SOD-123F,4,2,D5-D8,色环对准丝印阴极。,https://item.szlcsc.com/120144.html
+C501870,JF(吉福),ESD3C12V01V,ESD 保护 12 V,SOD-323,1,1,D9,PEN 对 VN，1 脚接 PEN。,https://www.lcsc.com/product-detail/C501870.html
+C30219,CJ(江苏长电/长晶),BAW56W,共阳双管 BAW56W,SOT-323,37,5,D101-D137,3 脚共阳接琴键，1 接音名，2 接音区。,https://item.szlcsc.com/30976.html
+C20526,CJ(江苏长电/长晶),MMBT3904(RANGE:100-300),NPN 3904,SOT-23,1,2,Q1,上管，1 基极，2 发射极，3 集电极。,https://item.szlcsc.com/21237.html
+C2931711,Doeshare(德芯),MMBT3906,PNP 3906,SOT-23,1,2,Q2,下管，1 基极，2 发射极，3 集电极。,https://www.lcsc.com/product-detail/C2931711.html
+C57089,BOURNS,3296W-1-102LF,1 kΩ 多圈微调,3296W 直插,1,0,RV1,焊前量 1、2 脚，先设约 180 Ω。,https://item.szlcsc.com/58119.html
+C34846,BOURNS,3296W-1-103LF,10 kΩ 多圈微调,3296W 直插,1,0,RV2,焊前量 1、2 脚，先设约 9.10 kΩ。,https://www.lcsc.com/product-detail/C34846.html
+C1779,SAMSUNG(三星),CL21A475KAQNNNE,4.7 µF 25 V X5R,0805,1,4,C1,USB5 输入滤波。,https://item.szlcsc.com/2131.html
+C14663,YAGEO(国巨),CC0603KRX7R9BB104,100 nF 50 V X7R,0603,15,10,"C2, C5, C6, C9-C12, C25-C32",电源旁路。,https://item.szlcsc.com/15331.html
+C263987,,VT1V101MCRE77,100 µF 35 V,贴片 6.3×7.7,2,1,"C3, C4",C3 正端接 PR，C4 正端接地。,https://www.lcsc.com/product-detail/C263987.html
+C263962,,CK1C470MCRD54,47 µF 16 V,贴片 5×5.4,2,1,"C7, C8",C7 正端接 P6，C8 正端接地。,https://www.lcsc.com/product-detail/C263962.html
+C48970202,HONOR(荣誉),RYHS16V1000UF6*15,1000 µF 16 V,直插 Φ6.3×15,2,0,"C13, C14",两只正端均接 MID，脚距 2.50 mm。,https://item.szlcsc.com/51295146.html
+C49326672,AIDE(爱迪电容),0805C0G223J500NT,22nF C0G 5%,0805,6,14,"C40-C43, C45, C46",定时电容，焊前测量，按各支路总值配对。,https://item.szlcsc.com/51802502.html
+C3880198,TDK,C1608C0G1H391J080AA,390pF C0G 5%,0603,1,5,C44,定时电容，焊前测量，按各支路总值配对。,https://item.szlcsc.com/4448726.html
+C47117442,HRE(芯声),CGA0805C0G103J500MT,10nF C0G 5%,0805,2,5,"C47, C49",定时电容，焊前测量，按各支路总值配对。,https://item.szlcsc.com/49309376.html
+C20069601,HRE(芯声),CSA0805C0G102J101HT,1nF C0G 5%,0805,1,5,C48,定时电容，焊前测量，按各支路总值配对。,https://item.szlcsc.com/21397862.html
+C3895245,TDK,C1608C0G1H821J080AA,820pF C0G 5%,0603,2,5,"C50, C52",定时电容，焊前测量，按各支路总值配对。,https://item.szlcsc.com/4463774.html
+C47117443,HRE(芯声),CGA0805C0G472J500HT,4.7nF C0G 5%,0805,2,5,"C51, C53",定时电容，焊前测量，按各支路总值配对。,https://item.szlcsc.com/49309377.html
+C19422605,TDK,C1608C0G1H511J,510pF C0G 5%,0603,1,5,C54,定时电容，焊前测量，按各支路总值配对。,https://item.szlcsc.com/20710902.html
+C111027,UNI-ROYAL(厚声),0603WAF100LT5E,100mΩ 1%,0603,2,8,"R29, R30",两条电源轨的 0.1 Ω 隔离链接，首次空载检查时暂不装。,https://item.szlcsc.com/112253.html
+C22979,UNI-ROYAL(厚声),0603WAF330KT5E,3.3Ω 1%,0603,2,8,"R26, R27",0603 厚膜电阻。,https://item.szlcsc.com/23706.html
+C22775,UNI-ROYAL(厚声),0603WAF1000T5E,100Ω 1%,0603,3,7,"R74, R82, R84",含定时电阻，筛选两臂电阻和，注意区分 kΩ 与 Ω。,https://www.lcsc.com/product-detail/C22775.html
+C22787,UNI-ROYAL(厚声),0603WAF1200T5E,120Ω 1%,0603,3,7,"R3, R5, R86",含定时电阻，筛选两臂电阻和，注意区分 kΩ 与 Ω。,https://item.szlcsc.com/23514.html
+C25194,UNI-ROYAL(厚声),0603WAF3600T5E,360Ω 1%,0603,1,9,R54,含定时电阻，筛选两臂电阻和，注意区分 kΩ 与 Ω。,https://item.szlcsc.com/25937.html
+C48136,UNI-ROYAL(厚声),0603WAF4530T5E,453Ω 1%,0603,4,6,"R4, R6, R46, R52",含定时电阻，筛选两臂电阻和，注意区分 kΩ 与 Ω。,https://www.lcsc.com/product-detail/C48136.html
+C21190,UNI-ROYAL(厚声),0603WAF1001T5E,1kΩ 1%,0603,4,6,"R8, R70, R78, R80",含定时电阻，筛选两臂电阻和，注意区分 kΩ 与 Ω。,https://item.szlcsc.com/21904.html
+C22765,UNI-ROYAL(厚声),0603WAF1201T5E,1.2kΩ 1%,0603,1,9,R44,含定时电阻，筛选两臂电阻和，注意区分 kΩ 与 Ω。,https://item.szlcsc.com/23492.html
+C4177,UNI-ROYAL(厚声),0603WAF1801T5E,1.8kΩ 1%,0603,3,7,"R48, R50, R72",含定时电阻，筛选两臂电阻和，注意区分 kΩ 与 Ω。,https://item.szlcsc.com/4584.html
+C4190,UNI-ROYAL(厚声),0603WAF2201T5E,2.2kΩ 1%,0603,7,5,"R24, R25, R31, R33, R42, R66, R76",含定时电阻，筛选两臂电阻和，注意区分 kΩ 与 Ω。,https://item.szlcsc.com/4597.html
+C22978,UNI-ROYAL(厚声),0603WAF3301T5E,3.3kΩ 1%,0603,1,9,R56,含定时电阻，筛选两臂电阻和，注意区分 kΩ 与 Ω。,https://item.szlcsc.com/23705.html
+C23162,UNI-ROYAL(厚声),0603WAF4701T5E,4.7kΩ 1%,0603,2,8,"R40, R68",含定时电阻，筛选两臂电阻和，注意区分 kΩ 与 Ω。,https://item.szlcsc.com/23889.html
+C23186,UNI-ROYAL(厚声),0603WAF5101T5E,5.1kΩ 1%,0603,4,6,"R1, R2, R58, R64",含定时电阻，筛选两臂电阻和，注意区分 kΩ 与 Ω。,https://item.szlcsc.com/23913.html
+C23189,UNI-ROYAL(厚声),0603WAF5601T5E,5.6kΩ 1%,0603,1,9,R62,含定时电阻，筛选两臂电阻和，注意区分 kΩ 与 Ω。,https://item.szlcsc.com/23916.html
+C4260,UNI-ROYAL(厚声),0603WAF6201T5E,6.2kΩ 1%,0603,1,9,R21,0603 厚膜电阻。,https://item.szlcsc.com/4667.html
+C25804,UNI-ROYAL(厚声),0603WAF1002T5E,10kΩ 1%,0603,5,5,"R19, R22, R32, R60, R61",含定时电阻，筛选两臂电阻和，注意区分 kΩ 与 Ω。,https://item.szlcsc.com/26547.html
+C22797,UNI-ROYAL(厚声),0603WAF1302T5E,13kΩ 1%,0603,1,9,R69,含定时电阻，筛选两臂电阻和，注意区分 kΩ 与 Ω。,https://item.szlcsc.com/23524.html
+C22793,UNI-ROYAL(厚声),0603WAF1372T5E,13.7kΩ 1%,0603,2,8,"R65, R77",含定时电阻，筛选两臂电阻和，注意区分 kΩ 与 Ω。,https://item.szlcsc.com/23520.html
+C22803,UNI-ROYAL(厚声),0603WAF1402T5E,14kΩ 1%,0603,3,7,"R20, R81, R85",含定时电阻，筛选两臂电阻和，注意区分 kΩ 与 Ω。,https://item.szlcsc.com/23530.html
+C22809,UNI-ROYAL(厚声),0603WAF1502T5E,15kΩ 1%,0603,2,8,"R73, R87",含定时电阻，筛选两臂电阻和，注意区分 kΩ 与 Ω。,https://item.szlcsc.com/23536.html
+C4210,UNI-ROYAL(厚声),0603WAF1602T5E,16kΩ 1%,0603,3,7,"R63, R79, R83",含定时电阻，筛选两臂电阻和，注意区分 kΩ 与 Ω。,https://item.szlcsc.com/4617.html
+C25810,UNI-ROYAL(厚声),0603WAF1802T5E,18kΩ 1%,0603,5,5,"R57, R59, R67, R71, R75",含定时电阻，筛选两臂电阻和，注意区分 kΩ 与 Ω。,https://item.szlcsc.com/26553.html
+C31850,UNI-ROYAL(厚声),0603WAF2202T5E,22kΩ 1%,0603,3,7,"R41, R49, R53",含定时电阻，筛选两臂电阻和，注意区分 kΩ 与 Ω。,https://item.szlcsc.com/32812.html
+C23352,UNI-ROYAL(厚声),0603WAF2402T5E,24kΩ 1%,0603,3,7,"R45, R51, R55",含定时电阻，筛选两臂电阻和，注意区分 kΩ 与 Ω。,https://item.szlcsc.com/24085.html
+C22967,UNI-ROYAL(厚声),0603WAF2702T5E,27kΩ 1%,0603,2,8,"R43, R47",含定时电阻，筛选两臂电阻和，注意区分 kΩ 与 Ω。,https://item.szlcsc.com/23694.html
+C23147,UNI-ROYAL(厚声),0603WAF3602T5E,36kΩ 1%,0603,1,9,R23,0603 厚膜电阻。,https://item.szlcsc.com/23874.html
+C25819,UNI-ROYAL(厚声),0603WAF4702T5E,47kΩ 1%,0603,16,10,R100-R115,0603 厚膜电阻。,https://item.szlcsc.com/26562.html
+C23178,UNI-ROYAL(厚声),0603WAF4703T5E,470kΩ 1%,0603,1,9,R17,0603 厚膜电阻。,https://item.szlcsc.com/23905.html
+C422957,UNI-ROYAL(厚声),0603WAF2205T5E,22MΩ 1%,0603,2,8,"R7, R18",0603 厚膜电阻。,https://www.lcsc.com/product-detail/C422957.html

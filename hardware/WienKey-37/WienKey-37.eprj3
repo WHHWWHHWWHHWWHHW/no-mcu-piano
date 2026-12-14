@@ -1,0 +1,141 @@
+{
+  "name": "WienKey-37",
+  "owner_uuid": "25da09c2ba4014db6ee31f6761ad5017",
+  "creator_uuid": "25da09c2ba4014db6ee31f6761ad5017",
+  "created_at": "2026-12-14 18:21:34",
+  "updated_at": "2026-12-14 18:21:34",
+  "modifier_uuid": "25da09c2ba4014db6ee31f6761ad5017",
+  "content": "37 音导电触笔电子琴 · 三个八度 · 模拟文氏桥 · USB-C 输入",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "6dd542b832bfbd34",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "f720e587bc972fb6": {
+        "uuid": "f720e587bc972fb6",
+        "title": "Board1",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "d1280c3ba389aa2f": {
+        "uuid": "d1280c3ba389aa2f",
+        "name": "Schematic1",
+        "board": "f720e587bc972fb6",
+        "source": "",
+        "version": "1797246480835",
+        "updateTime": 1797246480835
+      }
+    },
+    "sheets": {
+      "2c68e1c0729998ff": {
+        "uuid": "2c68e1c0729998ff",
+        "title": "01 Power",
+        "schematic_uuid": "d1280c3ba389aa2f",
+        "zIndex": 1,
+        "source": "",
+        "version": "1797243983777",
+        "updateTime": 1797243983777
+      },
+      "46fb839cb1d5c571": {
+        "uuid": "46fb839cb1d5c571",
+        "title": "02 Wien bridge",
+        "schematic_uuid": "d1280c3ba389aa2f",
+        "zIndex": 2,
+        "source": "",
+        "version": "1797246378534",
+        "updateTime": 1797246378534
+      },
+      "6b7ba8fa6878c596": {
+        "uuid": "6b7ba8fa6878c596",
+        "title": "03 Output",
+        "schematic_uuid": "d1280c3ba389aa2f",
+        "zIndex": 3,
+        "source": "",
+        "version": "1797246382922",
+        "updateTime": 1797246382922
+      },
+      "053d77d2bc89e82e": {
+        "uuid": "053d77d2bc89e82e",
+        "title": "04 Pitch",
+        "schematic_uuid": "d1280c3ba389aa2f",
+        "zIndex": 4,
+        "source": "",
+        "version": "1797246401410",
+        "updateTime": 1797246401410
+      },
+      "f1a8af72f9510ce4": {
+        "uuid": "f1a8af72f9510ce4",
+        "title": "05 Octave",
+        "schematic_uuid": "d1280c3ba389aa2f",
+        "zIndex": 5,
+        "source": "",
+        "version": "1797246478873",
+        "updateTime": 1797246478873
+      },
+      "e11702d70e75813d": {
+        "uuid": "e11702d70e75813d",
+        "title": "06 Keyboard",
+        "schematic_uuid": "d1280c3ba389aa2f",
+        "zIndex": 6,
+        "source": "",
+        "version": "1797246480835",
+        "updateTime": 1797246480835
+      }
+    },
+    "pcbs": {
+      "5cd480ff035a9297": {
+        "uuid": "5cd480ff035a9297",
+        "title": "PCB1",
+        "board": "f720e587bc972fb6",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1797246624810",
+        "updateTime": 1797246624810
+      }
+    },
+    "panels": {
+      "e03948a743854eb1": {
+        "uuid": "e03948a743854eb1",
+        "title": "Panel1",
+        "zIndex": null
+      }
+    },
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "25da09c2ba4014db6ee31f6761ad5017"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "6dd542b832bfbd34",
+    "settings": {
+      "UNIVERSAL": {
+        "dataType": "UNIVERSAL",
+        "data": {
+          "allowLibRename": true,
+          "defaultNetName": true,
+          "wireMultipleNet": true,
+          "netFlagCrossLayerConnection": true,
+          "netLabelCrossPageConnection": true,
+          "busGenerateNetClass": true,
+          "relevanceDisplayRow": "SINGLE",
+          "relevanceBelongSchPage": "NAME",
+          "relevanceLocation": "ZONE",
+          "multipartCrossLayer": true,
+          "nonElectronicAddIntoBom": false,
+          "nonElectronicUpdatePcb": false
+        }
+      }
+    }
+  }
+}

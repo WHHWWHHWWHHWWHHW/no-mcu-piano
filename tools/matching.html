@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="zh-CN">
+<!-- Code SPDX-License-Identifier: MIT | Copyright (c) 2026 WHHWWHHWWHHWWHHW | Embedded hardware data: CERN-OHL-S-2.0 / figures: CC BY 4.0 --><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src 'none'; object-src 'none'">
+<title>焊前配对与校音 | WienKey 37</title>
+<style>
+:root{--ink:#162e34;--green:#00675e;--mint:#e2f3eb;--dim:#53676b;--line:#d3dfd9;--light:#f4f6f3;--amber:#a43e13;--peach:#fff0e3;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--light);color:var(--ink);font:15px/1.62 "Microsoft YaHei UI","PingFang SC",sans-serif;font-variant-numeric:tabular-nums}h1,h2,p{margin:0}main,.mast{width:min(1120px,94vw);margin:auto}.banner{background:#143139;color:#fff}.mast,.actions,.statrow,.line,.end,.nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.mast{justify-content:space-between;min-height:60px;padding:11px 0}.brand{font:700 16px Arial;letter-spacing:1.4px;display:flex;gap:11px;align-items:center}.brand svg{width:40px;height:27px}.brand small{color:#c1d5d0;font:13px "Microsoft YaHei UI";letter-spacing:0;border-left:1px solid #71918e;padding-left:14px}.mast button{background:#22434b;color:#fff;border-color:#507177}.mast button:hover{background:#2e5358}button,select{font:inherit;font-size:14px;border-radius:7px;border:1px solid #b6c9c3;color:var(--ink);background:white;cursor:pointer;min-height:37px;padding:6px 14px;transition:background .1s}button:hover,button:focus-visible{background:var(--mint);color:var(--green)}*:focus-visible{outline:3px solid #16927c;outline-offset:2px}button.on{background:var(--green);color:white;border-color:var(--green)}.mast button.on{background:#e7fbf0;color:var(--ink)}.line{justify-content:space-between;margin:26px 0 18px}h1{font-size:28px;line-height:1.35;margin-bottom:6px}h2{font-size:18px}small,.hint,.line p,.end{font-size:13px;color:var(--dim)}.line>div:first-child{max-width:650px}.actions{gap:7px}.statrow{align-items:stretch;margin:0 0 19px;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.statrow>section{border-radius:12px;background:#fff;border:1px solid var(--line);padding:14px 18px}.statrow b{display:block;font-size:23px;line-height:1.28;margin-top:3px;color:#0a5e56}.track{background:var(--line);margin-top:10px;border-radius:5px;overflow:hidden}.track div{height:4px;background:var(--green);width:0;transition:width .2s}.nav{gap:7px;background:#dedfe036;width:max-content;border-radius:11px;border:1px solid var(--line);padding:4px;max-width:100%}.nav button{font-weight:bold;border:0;background:transparent;line-height:1.35}.nav button.on{background:var(--green)}.nav i{font:600 12px Consolas;letter-spacing:1px;margin-right:6px;opacity:.77}.warn,.note{background:var(--peach);color:var(--amber);border:1px solid #f4d2b9;padding:11px 16px;border-radius:8px;margin:12px 0;font-size:14px}.note{background:#e3f2ea;color:#144b43;border-color:#c1ddd1}.sub{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;align-items:center;margin:19px 0 9px}.box{border:1px solid var(--line);border-radius:11px;overflow:hidden;background:#fff}.scroll{overflow:auto}table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:middle;font-size:14px}tr:last-child>td{border:0}th{font-size:13px;color:#325557;background:#e6eeea;white-space:nowrap}tr:hover td{background:#fafcf9}td b{color:var(--green)}td span{display:block}td small{display:block;font-size:12px}.name{width:128px}.needed{width:105px}td.detail{white-space:normal;width:177px}.data{width:100%;padding:10px 12px;font:15px/1.42 Consolas,"Microsoft YaHei UI";border:1px solid #bbcdc8;border-radius:6px;background:#fcfdfc;color:var(--ink)}input::placeholder{color:#798a8b;font-size:13px}.problem,input.problem{border-color:#c44219;color:var(--amber);background:#fff8f1}.ok,.bad,.idle{background:#e6f4ee;color:var(--green);font-size:12px;font-weight:bold;padding:3px 8px;border-radius:5px;display:inline-block}.bad{color:var(--amber);background:var(--peach)}.idle{color:var(--dim);background:#f0f3f2}.where{display:inline;font-size:13px;padding:1px 4px;min-height:26px;background:none;color:var(--green);margin-right:5px;border:1px solid #b6d5cd;font-family:Consolas}.end{margin:22px 0 32px;justify-content:space-between}.thin{padding:5px 7px;font-size:13px}summary{cursor:pointer;font-weight:700;color:var(--green)}details{margin:14px 0;background:white;padding:12px 15px;border:1px solid var(--line);border-radius:8px}details p{font-size:14px;margin-top:7px;max-width:78ch}.headnote{font-weight:600}.rowhint{font-size:12px;margin-top:4px}.num{text-align:right;white-space:nowrap}#rows td{padding:9px 12px}#rows td:nth-child(3){min-width:260px}.dim{color:var(--dim)}.inline{display:inline-block;font-weight:600}.slot{line-height:1.9;white-space:nowrap;font-size:13px}.total{border-top:1px dashed var(--line);padding-top:4px;margin-top:3px;font-size:13px}#statsTable{min-width:700px}#outp{min-width:670px}#status{padding:0 0 0 8px;color:var(--dim);font-size:13px}#dialogue{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#113637;color:white;box-shadow:0 6px 25px #10222430;padding:12px 24px;max-width:86vw;border-radius:9px;z-index:10}label{cursor:pointer}[hidden]{display:none!important}
+@media(max-width:790px){.mast{gap:9px}.brand{font-size:15px}.actions{gap:5px}.statrow{grid-template-columns:repeat(2,1fr);gap:8px}.statrow>section{padding:10px 13px}.statrow b{font-size:20px}h1{font-size:24px}.line{margin:18px 0}.nav{width:100%;justify-content:space-between;gap:0}.nav button{padding:7px;flex:1;font-size:13px}.nav i{display:none}.line p{max-width:39em}#rows thead{display:none}#rows,#rows tbody,#rows tr,#rows td{display:block;width:100%}#rows tr{display:grid;grid-template-columns:1fr 1fr;gap:4px 8px;padding:10px;border-bottom:1px solid var(--line)}#rows td{border:0!important;padding:0}#rows td:nth-child(2){text-align:right}#rows td:nth-child(n+3){grid-column:1/3;min-width:0}#rows td.detail small{display:inline;margin-left:7px}.data{font-size:16px}.note,.warn{padding:10px 12px;font-size:13px}.line .actions{margin-top:2px}button,select{padding:6px 9px}#status{padding:0}.sub{margin-top:13px}.line>div:first-child{max-width:100%}#pairs .scroll,#calc .scroll{max-height:70vh}#statsTable td:first-child,#outp td:first-child{position:sticky;left:0;background:var(--light);box-shadow:1px 0 var(--line)}}
+@media print{@page{size:A4;margin:13mm}body,main{background:white;width:100%;font-size:10pt}.actions,.banner,.nav,.end,details,.line p,.track,.statrow,#inputs,#dialogue,.hideprint{display:none!important}#pairs,#calc{display:block!important}#calc{break-before:page}#calc .sub{margin-top:0}.box{border:none}#statsTable,#outp{min-width:0}#statsTable td,#outp td,.slot,.total,.where,#statsTable small,#outp small,th{font-size:8pt;line-height:1.3}.scroll{overflow:visible}th,td{padding:4px}.total{margin-top:1px;padding-top:1px}.where{min-height:0;border:none}.line{margin:2px}.warn,.note{font-size:9pt;padding:4px}tr{break-inside:avoid}h1{font-size:16pt}}
+@media print{
+@page{size:A4 portrait;margin:10mm}
+#pairs .sub{margin:5px 0}h1{font-size:14pt}h2{font-size:11pt}.note,.warn{padding:4px 6px;margin:4px 0;line-height:1.3;font-size:8pt}
+#outp td,#outp th,#outp small,.slot,.total,.where{font-size:8pt;line-height:1.19}
+#outp td,#outp th{padding:3px 5px}.slot{display:block}.where{display:inline;margin:0 4px 0 0;font-weight:bold;vertical-align:baseline}
+#statsTable td,#statsTable th{padding:3.2px 6px;line-height:1.21;font-size:9pt}
+#statsTable .ok,#statsTable .bad,#statsTable .idle,#outp .idle,#outp .ok,#outp .bad{font-size:8pt;padding:0 3px;line-height:1.23}
+#statsTable td:first-child,#outp td:first-child{position:static}#pairs .scroll,#calc .scroll{max-height:none}
+}
+button:disabled{opacity:.6;cursor:default}
+</style></head>
+<body>
+<header class="banner"><div class="mast">
+<div class="brand"><svg viewBox="0 0 42 28" aria-hidden="true"><rect width="42" height="28" rx="7" fill="#b4e4d0"/><path d="M5 14 Q13 -5 21 14 T37 14" fill="none" stroke="#125951" stroke-width="2.4"/></svg>WIENKEY 37 <small>装配辅助</small></div>
+<div class="actions"><button id="import">导入记录</button><input hidden type="file" id="file" accept=".json,application/json"><button id="backup">备份读数</button><button class="on" id="download">导出配对表</button></div>
+</div></header>
+<main>
+<div class="line"><div><h1>焊前配对与校音</h1><p>把同规格的器件按测量顺序排好，记下读数。程序只在同一料号内挑选和交换，每件最多分配一次。</p></div>
+<div class="actions"><button id="demo">先看示例</button><button id="print">打印结果</button><button id="clear">清空记录</button></div></div>
+<div hidden id="demoWarn" class="warn">正在试用示例数据。示例读数是人为构造的练习值，退出后恢复你的记录。</div>
+<div class="statrow">
+<section><small>可分配的定时件</small><b id="qParts">0 / 63</b><div class="track"><div id="tip"></div></div></section>
+<section><small>数量足够的规格</small><b id="qSku">0 / 29</b></section>
+<section><small>读数齐全的键</small><b id="qReady">0 / 37</b></section>
+<section><small>配对后的最大估算频差</small><b id="qMax">—</b></section>
+</div>
+<nav class="nav" aria-label="操作步骤">
+<button data-tab="inputs" class="on"><i>01</i>录入读数</button>
+<button data-tab="pairs"><i>02</i>配对结果</button>
+<button data-tab="calc"><i>03</i>逐键估算</button></nav>
+<div id="alert" hidden class="warn" role="status"></div>
+<div id="inputs">
+<div class="sub"><h2>29 种定时阻容</h2><div class="actions"><span id="status" aria-live="polite"></span><select id="filter" aria-label="筛选器件"><option value="all">全部</option><option value="C">只看电容</option><option value="R">只看电阻</option><option value="lack">缺读数或有错</option></select></div></div>
+<div class="note">优先量 22 nF 电容。每行用空格、逗号或分号分开，不要用千位分隔符。电容默认用 nF，电阻默认用 Ω，也可写 390pF、2.2kΩ。保留给电源、功放的器件要先分出来。</div>
+<div class="box"><div class="scroll"><table id="rows"><thead><tr><th class="name">规格与编号</th><th class="needed">定时用量</th><th>按编号从小到大录入，每行最多 80 件</th><th>状态</th></tr></thead><tbody id="items"></tbody></table></div></div>
+</div>
+<div id="pairs" hidden><div class="sub"><h2>12 组电阻与 4 组电容</h2><span class="hint">位号可点回对应的读数行。# 代表该行的第几件。</span></div>
+<div class="note">电阻按串联总和配对，电容按各臂并联总和配对。相同料号用于多处，补充读数后分配可能变化。全部录完再打印、分袋、焊接。</div>
+<div class="box"><div class="scroll"><table id="outp"><thead><tr><th>选择组</th><th>串联臂 S</th><th>并联臂 P</th><th>筛选建议</th></tr></thead><tbody id="match"></tbody></table></div></div></div>
+<div id="calc" hidden><div class="sub"><h2>37 键频率估算<span id="practiceFlag" hidden>　·　示例数据</span></h2><label class="hideprint"><input type="checkbox" id="risk">只看超出 ±0.5% 或缺读数的键</label></div>
+<div class="note">用标称仿真频率乘以四组阻容变化的几何修正因子。这里仅估算阻容变化，未重新仿真。开关寄生、电源与接触状态仍需实测。</div>
+<div class="box"><div class="scroll"><table id="statsTable"><thead><tr><th>键位</th><th>选阻 / 选容</th><th class="num">目标 Hz</th><th class="num">标称仿真 Hz</th><th class="num">配对估算 Hz</th><th class="num">估算频差</th><th class="num">临界增益变化</th></tr></thead><tbody id="prediction"></tbody></table></div></div>
+<p class="hint" id="noRisk" hidden>已录入的 37 键均在估算频差范围内。</p></div>
+<details><summary>如何理解结果与估算误差</summary>
+<p>示例值与个人读数分开保存。实测时按下方标注的单位输入，小数点用英文句点。偏离标称超过 15% 的整行暂停配对，请检查数量级或混料。备份读数可用于换设备和恢复记录。</p>
+<p>程序在每个料号内部尝试交换已选器件和备用器件，以减小两臂总值偏差与比例变化。它是近似搜索，不能保证全局最优。缺少的器件只按标称值占位，显示为待测。单臂电阻总值偏差超过 0.2% 或电容总值偏差超过 0.5% 时建议复选。</p>
+<p>令 Rs、Rp、Cs、Cp 分别为串联臂和并联臂的电阻、电容总值。用“0”表示对应标称值。估算频率为标称仿真值乘以 √[(Rs0 Rp0 Cs0 Cp0) / (Rs Rp Cs Cp)]。临界增益变化是理想式 1 + Rs/Rp + Cp/Cs 相对于标称值的变化量。正数表示起振可能更困难。</p>
+<p>电容测量前做表笔开路补偿。已焊上板的器件会受其他支路影响。用成品电路的 TP1、TP3 复测，再把结果记到 bom/WienKey-37.xlsx 工作簿的逐键验收表。若只在一排整体偏低，见 docs/WienKey-37.pdf 第 11 页。</p></details>
+<div class="end"><span>本机离线运行。重要数据请另存备份。</span><span>WienKey 37　/　Rev 1.0</span></div>
+</main><div role="status" id="dialogue" hidden></div>
+<script>
+'use strict';
+const info={"tools":[{"c":"C49326672","rows":["C40","C41","C42","C43","C45","C46"],"n":1,"label":"22nF","v":22.0},{"c":"C3880198","rows":["C44"],"n":1,"label":"390pF","v":0.39},{"c":"C47117442","rows":["C47","C49"],"n":1,"label":"10nF","v":10.0},{"c":"C20069601","rows":["C48"],"n":1,"label":"1nF","v":1.0},{"c":"C3895245","rows":["C50","C52"],"n":1,"label":"820pF","v":0.8200000000000001},{"c":"C47117443","rows":["C51","C53"],"n":1,"label":"4.7nF","v":4.7},{"c":"C19422605","rows":["C54"],"n":1,"label":"510pF","v":0.51},{"c":"C22775","rows":["R74","R82","R84"],"n":0,"label":"100Ω","v":100.0},{"c":"C22787","rows":["R86"],"n":0,"label":"120Ω","v":120.0},{"c":"C25194","rows":["R54"],"n":0,"label":"360Ω","v":360.0},{"c":"C48136","rows":["R46","R52"],"n":0,"label":"453Ω","v":453.0},{"c":"C21190","rows":["R70","R78","R80"],"n":0,"label":"1kΩ","v":1000.0},{"c":"C22765","rows":["R44"],"n":0,"label":"1.2kΩ","v":1200.0},{"c":"C4177","rows":["R48","R50","R72"],"n":0,"label":"1.8kΩ","v":1800.0},{"c":"C4190","rows":["R42","R66","R76"],"n":0,"label":"2.2kΩ","v":2200.0},{"c":"C22978","rows":["R56"],"n":0,"label":"3.3kΩ","v":3300.0},{"c":"C23162","rows":["R40","R68"],"n":0,"label":"4.7kΩ","v":4700.0},{"c":"C23186","rows":["R58","R64"],"n":0,"label":"5.1kΩ","v":5100.0},{"c":"C23189","rows":["R62"],"n":0,"label":"5.6kΩ","v":5600.0},{"c":"C25804","rows":["R60","R61"],"n":0,"label":"10kΩ","v":10000.0},{"c":"C22797","rows":["R69"],"n":0,"label":"13kΩ","v":13000.0},{"c":"C22793","rows":["R65","R77"],"n":0,"label":"13.7kΩ","v":13700.0},{"c":"C22803","rows":["R81","R85"],"n":0,"label":"14kΩ","v":14000.0},{"c":"C22809","rows":["R73","R87"],"n":0,"label":"15kΩ","v":15000.0},{"c":"C4210","rows":["R63","R79","R83"],"n":0,"label":"16kΩ","v":16000.0},{"c":"C25810","rows":["R57","R59","R67","R71","R75"],"n":0,"label":"18kΩ","v":18000.0},{"c":"C31850","rows":["R41","R49","R53"],"n":0,"label":"22kΩ","v":22000.0},{"c":"C23352","rows":["R45","R51","R55"],"n":0,"label":"24kΩ","v":24000.0},{"c":"C22967","rows":["R43","R47"],"n":0,"label":"27kΩ","v":27000.0}],"groups":[{"name":"C","n":0,"s":["R40","R41"],"p":["R42","R43"],"a":26700,"b":29200},{"name":"C#","n":0,"s":["R44","R45"],"p":["R46","R47"],"a":25200,"b":27453},{"name":"D","n":0,"s":["R48","R49"],"p":["R50","R51"],"a":23800,"b":25800},{"name":"D#","n":0,"s":["R52","R53"],"p":["R54","R55"],"a":22453,"b":24360},{"name":"E","n":0,"s":["R56","R57"],"p":["R58","R59"],"a":21300,"b":23100},{"name":"F","n":0,"s":["R60","R61"],"p":["R62","R63"],"a":20000,"b":21600},{"name":"F#","n":0,"s":["R64","R65"],"p":["R66","R67"],"a":18800,"b":20200},{"name":"G","n":0,"s":["R68","R69"],"p":["R70","R71"],"a":17700,"b":19000},{"name":"G#","n":0,"s":["R72","R73"],"p":["R74","R75"],"a":16800,"b":18100},{"name":"A","n":0,"s":["R76","R77"],"p":["R78","R79"],"a":15900,"b":17000},{"name":"A#","n":0,"s":["R80","R81"],"p":["R82","R83"],"a":15000,"b":16100},{"name":"B","n":0,"s":["R84","R85"],"p":["R86","R87"],"a":14100,"b":15120},{"name":"O3","n":1,"s":["C40","C41"],"p":["C42","C43","C44"],"a":44.0,"b":44.39},{"name":"O4","n":1,"s":["C45"],"p":["C46"],"a":22.0,"b":22.0},{"name":"O5","n":1,"s":["C47","C48"],"p":["C49","C50"],"a":11.0,"b":10.82},{"name":"O6","n":1,"s":["C51","C52"],"p":["C53","C54"],"a":5.52,"b":5.21}],"tests":[{"id":1,"name":"C3","goal":132.0,"base":131.96888541242296},{"id":2,"name":"C#3","goal":140.0071426749364,"base":139.78954734193442},{"id":3,"name":"D3","goal":148.5,"base":148.06851806681283},{"id":4,"name":"D#3","goal":156.53274417833478,"base":156.58250290368542},{"id":5,"name":"E3","goal":165.0,"base":164.8067284047935},{"id":6,"name":"F3","goal":176.0,"base":175.52508809913192},{"id":7,"name":"F#3","goal":186.67619023324855,"base":186.8421843232257},{"id":8,"name":"G3","goal":198.0,"base":198.1930627318623},{"id":9,"name":"G#3","goal":208.71032557111303,"base":208.1272318208791},{"id":10,"name":"A3","goal":220.0,"base":220.386608671885},{"id":11,"name":"A#3","goal":233.3452377915607,"base":232.7955196579582},{"id":12,"name":"B3","goal":247.5,"base":247.3538414067569},{"id":13,"name":"C4","goal":264.0,"base":264.12298748509266},{"id":14,"name":"C#4","goal":280.0142853498728,"base":279.77591991038554},{"id":15,"name":"D4","goal":297.0,"base":296.35221044111245},{"id":16,"name":"D#4","goal":313.06548835666956,"base":313.38449601841364},{"id":17,"name":"E4","goal":330.0,"base":329.84480701139836},{"id":18,"name":"F4","goal":352.0,"base":351.2954260929109},{"id":19,"name":"F#4","goal":373.3523804664971,"base":373.94713896352374},{"id":20,"name":"G4","goal":396.0,"base":396.6630700324988},{"id":21,"name":"G#4","goal":417.42065114222606,"base":416.5363320408683},{"id":22,"name":"A4","goal":440.0,"base":441.074261656218},{"id":23,"name":"A#4","goal":466.6904755831214,"base":465.89443564554784},{"id":24,"name":"B4","goal":495.0,"base":495.0180166645903},{"id":25,"name":"C5","goal":528.0,"base":528.6656914498132},{"id":26,"name":"C#5","goal":560.0285706997456,"base":560.0258550362494},{"id":27,"name":"D5","goal":594.0,"base":593.1347879763613},{"id":28,"name":"D#5","goal":626.1309767133391,"base":627.1908314319461},{"id":29,"name":"E5","goal":660.0,"base":659.9838031007098},{"id":30,"name":"F5","goal":704.0,"base":702.8794357651476},{"id":31,"name":"F#5","goal":746.7047609329942,"base":748.0362254775478},{"id":32,"name":"G5","goal":792.0,"base":793.3893140248659},{"id":33,"name":"G#5","goal":834.8413022844521,"base":833.0949584729574},{"id":34,"name":"A5","goal":880.0,"base":882.1450414622803},{"id":35,"name":"A#5","goal":933.3809511662428,"base":931.7496220550806},{"id":36,"name":"B5","goal":990.0,"base":989.7851029909542},{"id":37,"name":"C6","goal":1056.0,"base":1058.1079801129918}]};
+const $=id=>document.getElementById(id), {tools,groups,tests}=info;
+const slotMap={}, groupMap={},idMap={},qKey='WienKey37-Measure-10';
+groups.forEach((g,i)=>[...g.s,...g.p].forEach(v=>{groupMap[v]=i}));
+tools.forEach((q,j)=>{idMap[q.c]=j;q.rows.forEach(v=>slotMap[v]=q)});
+let my={},practice={},demo=false,view='inputs',timer,notice,errors=0,last=null;
+const val=(x,n=5)=>Number(x.toFixed(n)).toString();
+const sign=(x,n=3)=>(x>=.5*Math.pow(10,-n)?'+':'')+(Math.abs(x)<.5*Math.pow(10,-n)?0:x).toFixed(n);
+const pct=(x,n=3)=>sign(x,n)+'%';
+const unit=q=>q.n?'nF':'Ω';
+function flash(s){$('dialogue').textContent=s;$('dialogue').hidden=false;clearTimeout(notice);notice=setTimeout(()=>$('dialogue').hidden=true,2800)}
+function unpack(a){
+ if(a?.version!==1||!a.values||typeof a.values!=='object'||Array.isArray(a.values))throw Error('格式无效');
+ const c={};for(const [k,v] of Object.entries(a.values)){
+  if(!(Object.hasOwn(idMap,k))||typeof v!=='string'||v.length>4000)throw Error('读数格式或料号不符');
+  c[k]=v
+ }return c
+}
+try{const text=localStorage.getItem(qKey);if(text)my=unpack(JSON.parse(text))}catch{flash('无法读取原记录，请手动导入备份。')}
+function save(){
+ if(demo){$('status').textContent='示例演练';return}
+ try{localStorage.setItem(qKey,JSON.stringify({version:1,values:my}));$('status').textContent='本机已保存'}
+ catch{$('status').textContent='请用备份读数保存'}
+}
+function parse(s,q){
+ const raw=s.trim().split(/[\s,;，；、]+/u).filter(Boolean);if(raw.length>80)return{bad:'超出 80 件',a:[]};
+ let a=[];
+ for(let i=0;i<raw.length;i++){
+  let word=raw[i].normalize('NFKC').toLowerCase();
+  let m=word.match(q.n?/^((?:\d+\.?\d*|\.\d+))(p|pf|n|nf|u|uf|μf)?$/:/^((?:\d+\.?\d*|\.\d+))(?:([k]?)(?:ω|ohms?)?)?$/);
+  if(!m)return{bad:'第 '+(i+1)+' 项格式有误',a:[]};
+  let x=Number(m[1])*(q.n?((m[2]||'n')[0]==='p'?.001:['u','uf','μf'].includes(m[2])?1000:1):m[2]==='k'?1000:1);
+  if(!Number.isFinite(x)||x<=0||Math.abs(x/q.v-1)>.15000001)return{bad:'第 '+(i+1)+' 项请查单位',a:[]};
+  a.push({x,i:i+1});
+ }
+ return{bad:'',a}
+}
+function choose(dataset){
+ const v={},rec=[],bad=[],pools=[];
+ let slots=0,ready=0;
+ for(const q of tools){
+  const d=parse(dataset[q.c]||'',q),size=q.rows.length;
+  let pool=d.a.slice().sort((a,b)=>Math.abs(a.x-q.v)-Math.abs(b.x-q.v)||a.i-b.i);
+  if(d.bad)bad.push(q.label);rec.push(d);
+  slots+=Math.min(size,pool.length);ready+=pool.length>=size;
+  while(pool.length<size)pool.push({x:q.v,i:0});
+  q.rows.forEach((r,i)=>v[r]=pool[i]);pools.push(pool);
+ }
+ function total(list){let x=0;for(const r of list)x+=v[r].x;return x}
+ function score(j){
+  const g=groups[j],s=total(g.s)/g.a-1,p=total(g.p)/g.b-1;
+  const limit=g.n?.005:.002;
+  return (s*s+p*p+.8*(s-p)**2+1.5*Math.max(0,Math.abs(s)-limit)**2+1.5*Math.max(0,Math.abs(p)-limit)**2)/(limit**2)
+ }
+ function switchPair(q,pool,i,j){
+  const a=pool[i];pool[i]=pool[j];pool[j]=a;
+  v[q.rows[i]]=pool[i];if(j<q.rows.length)v[q.rows[j]]=pool[j]
+ }
+ function assess(){let x=0;for(let j=0;j<groups.length;j++)x+=score(j);return x}
+ let bestCost=assess(),best={...v};
+ const before=bestCost;
+ // Deterministic multistart, restricted to parts of the same SKU.
+ let seed=19127;function rnd(){seed=(1664525*seed+1013904223)>>>0;return seed/4294967296}
+ for(let start=0;start<(slots?6:1);start++){
+  if(start&&bestCost<1e-14)break;
+  if(start)tools.forEach((q,j)=>{
+   const pool=pools[j],n=q.rows.length;
+   for(let i=0;i<n;i++)switchPair(q,pool,i,i+Math.floor(rnd()*(Math.min(pool.length,n+5)-i)));
+  });
+  for(let iter=0;iter<11;iter++){
+   let improved=false;
+   for(let key=0;key<tools.length;key++){
+    const j=iter%2?tools.length-key-1:key;
+    const q=tools[j],p=pools[j];let swap=null,delta=-1e-11;
+    for(let i=0;i<q.rows.length;i++){
+     const a=groupMap[q.rows[i]];
+     for(let k=i+1;k<p.length;k++){
+      if(p[i].x===p[k].x)continue;
+      const b=k<q.rows.length?groupMap[q.rows[k]]:a;
+      const prior=score(a)+(a===b?0:score(b));
+      switchPair(q,p,i,k);
+      const change=score(a)+(a===b?0:score(b))-prior;
+      switchPair(q,p,i,k);
+      if(change<delta){delta=change;swap=[i,k]}
+     }
+    }
+    if(swap){switchPair(q,p,...swap);improved=true}
+   }
+   if(!improved)break
+  }
+  const cost=assess();if(cost<bestCost-1e-10){bestCost=cost;best={...v}}
+ }
+ Object.assign(v,best);
+ const groupsView=groups.map(g=>{
+  const sx=total(g.s),px=total(g.p),count=[...g.s,...g.p].filter(r=>!v[r].i).length;
+  const ds=(sx/g.a-1)*100,dp=(px/g.b-1)*100;
+  return{...g,sx,px,ds,dp,count,accept:Math.max(Math.abs(ds),Math.abs(dp))<=(g.n?.50:.20)+1e-9};
+ });
+ const pred=tests.map(m=>{
+  const r=groupsView[(m.id-1)%12],c=groupsView[12+Math.floor((m.id-1)/12)];
+  const name=r.name+' / '+c.name;
+  if(r.count+c.count)return{...m,nameG:name,done:false};
+  const f=m.base*Math.sqrt((r.a*r.b*c.a*c.b)/(r.sx*r.px*c.sx*c.px)),delta=(f/m.goal-1)*100;
+  return{...m,nameG:name,done:true,f,delta,change:r.sx/r.px+c.px/c.sx-r.a/r.b-c.b/c.a}
+ });
+ return{v,rec,slots,ready,bad,gs:groupsView,pred,before,cost:bestCost}
+}
+function renderRows(){
+ const set=demo?practice:my;
+ $('items').innerHTML=tools.map((q,j)=>'<tr id="row'+j+'"><td class="name"><b>'+q.label+'</b><small>'+q.c+'</small></td><td class="needed">'+q.rows.length+' 件<small>单位 '+unit(q)+'</small></td><td><input class="data" data-i="'+j+'" id="in'+j+'" maxlength="4000" aria-label="'+q.label+' 读数" placeholder="标称 '+val(q.v)+' '+unit(q)+'，用空格分隔" autocomplete="off" spellcheck="false"><small class="rowhint">'+q.rows.join('、')+'</small></td><td class="detail" id="note'+j+'"></td></tr>').join('');
+ for(const [j,q] of tools.entries())$('in'+j).value=set[q.c]||''
+}
+function calc(forceFilter=false){
+ clearTimeout(timer);
+ const u=last=choose(demo?practice:my);errors=u.bad.length;
+ $('qParts').textContent=u.slots+' / 63';$('qSku').textContent=u.ready+' / 29';
+ $('tip').style.width=(100*u.slots/63)+'%';
+ $('alert').hidden=!errors;$('alert').textContent='请检查 '+u.bad.join('、')+'。有误的整行暂停参与配对。';
+ const done=u.pred.filter(r=>r.done);$('qReady').textContent=done.length+' / 37';
+ let worst=done.length?Math.max(...done.map(r=>Math.abs(r.delta))):null;
+ $('qMax').textContent=worst===null?'—':worst.toFixed(3)+'%';$('qMax').style.color=worst>.50?'var(--amber)':'';
+ u.rec.forEach((d,j)=>{
+  const n=tools[j].rows.length-d.a.length;
+  $('in'+j).classList.toggle('problem',!!d.bad);$('in'+j).setAttribute('aria-invalid',!!d.bad);
+  $('note'+j).innerHTML=d.bad?'<span class="bad">'+d.bad+'</span>':'<span class="'+(n>0?'idle':'ok')+'">'+(n>0?'还缺 '+n+' 件':'可分配')+'</span><small>录入 '+d.a.length+' 件'+(n<0?'，余 '+(-n)+' 件':'')+'</small>'
+ });
+ if(forceFilter)filter();
+ function arm(g,idx){
+  const a=idx?g.p:g.s,unitStr=unit(g),sum=idx?g.px:g.sx,lim=idx?g.b:g.a,dd=idx?g.dp:g.ds;
+  return a.map(r=>{
+   const reading=u.v[r];return '<span class="slot"><button class="where" data-focus="'+idMap[slotMap[r].c]+'">'+r+'</button>'+(reading.i?'<b>#'+reading.i+'</b>　'+val(reading.x)+' '+unitStr:'<span class="dim inline">待测</span>')+'</span>'
+  }).join('')+'<span class="total">'+(a.some(r=>!u.v[r].i)?'目标 '+val(lim)+' '+unitStr:'合计 '+val(sum)+' '+unitStr+'　'+pct(dd))+'</span>'
+ }
+ $('match').innerHTML=u.gs.map(g=>'<tr><td><b>'+g.name+'</b><small>'+(g.n?'音区':'音名')+'</small></td><td>'+arm(g,0)+'</td><td>'+arm(g,1)+'</td><td>'+(g.count?'<span class="idle">缺 '+g.count+' 件</span>':g.accept?'<span class="ok">偏差较小</span>':'<span class="bad">建议复选</span>')+'<small>目标 S / P<br>'+val(g.a)+' / '+val(g.b)+' '+unit(g)+'</small></td></tr>').join('');
+ paintCalc()
+}
+function paintCalc(){
+ const shown=last.pred.filter(m=>!$('risk').checked||!m.done||Math.abs(m.delta)>.5);
+ $('noRisk').hidden=!!shown.length;
+ $('prediction').innerHTML=shown.map(m=>'<tr><td><b>K'+m.id+'　'+m.name+'</b></td><td>'+m.nameG+'</td><td class="num">'+m.goal.toFixed(2)+'</td><td class="num">'+m.base.toFixed(2)+'</td>'+(m.done?'<td class="num"><b>'+m.f.toFixed(2)+'</b></td><td class="num"><span class="'+(Math.abs(m.delta)>.5?'bad':'ok')+'">'+pct(m.delta)+'</span></td><td class="num">'+sign(m.change,5)+'</td>':'<td colspan="3" class="num dim">待补足读数</td>')+'</tr>').join('')
+}
+function filter(){
+ const pick=$('filter').value;
+ for(let [j,q] of tools.entries())$('row'+j).hidden=!(pick==='all'||pick==='lack'&&last.rec[j].a.length<q.rows.length||pick===(q.n?'C':'R'))
+}
+function tab(name){
+ view=name;calc(true);
+ for(let b of document.querySelectorAll('[data-tab]')){
+  b.classList.toggle('on',name===b.dataset.tab);b.setAttribute('aria-pressed',name===b.dataset.tab);
+  $(b.dataset.tab).hidden=b.dataset.tab!==name
+ }
+}
+function download(name,str,type){
+ const u=URL.createObjectURL(new Blob([str],{type}));
+ const a=document.createElement('a');a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),1500)
+}
+function exportTSV(){
+ calc();if(errors){flash('先纠正标记的读数');tab('inputs');return}
+ const output=[[demo?'示例演练数据，不能用于焊接':'WienKey 37 焊前配对，仅作筛选参考'],['组别','臂','位号','料号','同料号序号','实测','单位','单件标称','臂目标','臂实测总和']];
+ for(const g of last.gs){
+  for(const l of ['s','p']){
+   const complete=g[l].every(r=>last.v[r].i);
+   for(const r of g[l]){
+    const it=last.v[r],q=slotMap[r];
+    output.push([g.name,l==='s'?'串联臂':'并联臂',r,q.c,it.i||'待测',it.i?val(it.x,7):'',unit(q),val(q.v),l==='s'?g.a:g.b,complete?val(l==='s'?g.sx:g.px,6):''])
+   }
+  }
+ }
+ output.push([],['琴键','音名','选阻与选容','目标_Hz','标称仿真_Hz','配对估算_Hz','估算频差_%','临界增益变化']);
+ for(const m of last.pred)output.push(['K'+m.id,m.name,m.nameG,val(m.goal),val(m.base),m.done?val(m.f):'',m.done?val(m.delta):'',m.done?val(m.change):'']);
+ download((demo?'示例-':'')+'WienKey37-焊前配对表.tsv','\uFEFF'+output.map(x=>x.join('\t')).join('\r\n'),'text/tab-separated-values;charset=utf-8')
+}
+function resetExample(){
+ demo=!demo;if(demo){
+  let seed=8;practice={};for(const q of tools)practice[q.c]=Array.from({length:q.rows.length+4},()=>{seed=(seed*16807)%2147483647;return val(q.v*(1+(seed/2147483647-.5)*(q.n?.023:.009)),q.n?4:2)}).join(' ')
+ }
+ $('demoWarn').hidden=!demo;$('practiceFlag').hidden=!demo;$('demo').textContent=demo?'退出示例':'先看示例';$('backup').disabled=$('import').disabled=$('clear').disabled=demo;
+ $('filter').value='all';$('risk').checked=false;renderRows();tab(demo?'pairs':'inputs');$('status').textContent=demo?'示例演练':'已退出示例'
+}
+$('items').addEventListener('input',e=>{
+ if(!e.target.matches('.data'))return;
+ const q=tools[Number(e.target.dataset.i)];(demo?practice:my)[q.c]=e.target.value;
+ save();clearTimeout(timer);timer=setTimeout(()=>calc(),130)
+});
+$('items').addEventListener('paste',e=>{
+ if(!e.target.matches('.data'))return;const v=e.clipboardData.getData('text/plain');if(!/[\r\n\t]/.test(v))return;
+ e.preventDefault();const t=e.target;t.setRangeText(v.replace(/[\r\n\t]+/g,' '),t.selectionStart,t.selectionEnd,'end');t.dispatchEvent(new Event('input',{bubbles:true}))
+});
+$('items').addEventListener('keydown',e=>{
+ if(e.key!=='Enter'||!e.target.matches('.data'))return;
+ const n=Number(e.target.dataset.i);for(let j=n+1;j<tools.length;j++)if(!$('row'+j).hidden){$('in'+j).focus();return}
+ e.target.blur();calc(true);flash('可转到配对结果查看')
+});
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.tab)tab(b.dataset.tab);
+ if(b.dataset.focus){$('filter').value='all';tab('inputs');const target=$('in'+b.dataset.focus);target.focus();target.scrollIntoView({block:'center'})}
+});
+$('risk').onchange=paintCalc;$('filter').onchange=filter;$('demo').onclick=resetExample;
+$('clear').onclick=()=>{if(confirm('清空此设备当前的测量记录？')){my={};save();$('filter').value='all';renderRows();tab('inputs')}};
+$('print').onclick=()=>{calc();if(errors){flash('请检查读数后再打印');return}const old=$('risk').checked;$('risk').checked=false;paintCalc();window.print();$('risk').checked=old;paintCalc()};
+$('download').onclick=exportTSV;
+$('backup').onclick=()=>download('WienKey37-实测读数.json',JSON.stringify({version:1,values:my},null,2),'application/json');
+$('import').onclick=()=>$('file').click();
+$('file').onchange=async ev=>{
+ const f=ev.target.files[0];ev.target.value='';if(!f||demo)return;
+ try{
+  if(f.size>512000)throw Error('文件过大');
+  const next=unpack(JSON.parse(await f.text()));
+  if(Object.values(my).some(t=>t)&&!confirm('将本机记录替换为导入的读数？'))return;
+  my=next;save();$('filter').value='all';renderRows();tab('inputs');flash('已导入读数')
+ }catch{flash('无法识别，请使用本工具备份的 JSON 文件')}
+};
+renderRows();tab('inputs')
+
+</script>
+</body></html>

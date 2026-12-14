@@ -1,0 +1,19 @@
+* text=auto eol=lf
+*.epro2 binary
+*.xlsx binary
+*.npz binary
+*.pdf binary
+*.png binary
+*.zip binary
+*.eprj3 -text
+*.ecfg -text
+*.esch2 -text
+*.epcb2 -text
+*.epan2 -text
+*.csv -text
+*.tsv -text
+*.ipc binary
+*.svg -text
+hardware/WienKey-37/** linguist-generated
+hardware/schematics/** linguist-generated
+simulation/*.csv linguist-generated

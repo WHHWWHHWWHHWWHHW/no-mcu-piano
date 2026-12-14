@@ -1,0 +1,17 @@
+# Local measurements, models and solver output
+models.lib
+*.raw
+*.log
+*.tmp
+*.bak
+*.py[cod]
+__pycache__/
+.venv/
+.DS_Store
+Thumbs.db
+~$*
+*.code-workspace
+.idea/
+.vscode/
+*.eprj3.lock
+*.lck
